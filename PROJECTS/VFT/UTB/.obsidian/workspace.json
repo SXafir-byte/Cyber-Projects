@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "financial_tech/How downtime and data breaches affect FinTech clients.md",
+                "file": "Notes_and_hows/Steps for creating and using a profile.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "How downtime and data breaches affect FinTech clients"
+              "title": "Steps for creating and using a profile"
+            }
+          },
+          {
+            "id": "67a502368e4a58b0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "project_management/Project Charter.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Project Charter"
             }
           }
         ]
@@ -188,10 +202,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "2e008f77f604954d",
+  "active": "efb8c0633ea0c30b",
   "lastOpenFiles": [
-    "financial_tech/What types of sensitive information financial companies handle.md",
+    "Notes_and_hows",
     "financial_tech/How downtime and data breaches affect FinTech clients.md",
+    "Notes_and_hows/Steps for creating and using a profile.md",
+    "project_management/Project Charter.md",
+    "financial_tech/What types of sensitive information financial companies handle.md",
     "financial_tech/How financial institutions depend on third-party software.md",
     "financial_tech/What a financial technology service provider does.md",
     "financial_tech/How banks and credit unions operate.md"
