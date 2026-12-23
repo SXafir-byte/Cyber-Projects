@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PROJECTS/VFT/UTB/Project Sentinel.md",
+                "file": "PROJECTS/VFT/infrastructure/Vantage Portal - Pilot 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Project Sentinel"
+              "title": "Vantage Portal - Pilot 1"
             }
           }
         ]
@@ -190,19 +190,23 @@
   },
   "active": "fa1148f023644b5d",
   "lastOpenFiles": [
+    "Pasted image 20261222152948.png",
+    "PROJECTS/VFT/UTB/project_management/Project Charter.md",
+    "PROJECTS/VFT/infrastructure/Vantage Portal - Pilot 1.md",
+    "PROJECTS/VFT/~$mpany_Profile.docx",
+    "PROJECTS/VFT/UTB/Project Sentinel.md",
+    "README.md",
+    "PROJECTS/VFT/UTB/Notes_and_hows/Steps for creating and using a profile.md",
+    "PROJECTS/VFT/UTB/Notes_and_hows",
     "PROJECTS/VFT/UTB/project_management/~$nTech_Project_Charter_Template.docx",
     "PROJECTS/VFT/UTB/project_management/FinTech_Project_Charter_Template.docx",
-    "PROJECTS/VFT/~$mpany_Profile.docx",
     "PROJECTS/VFT/UTB/financial_tech/How banks and credit unions operate.md",
     "PROJECTS/VFT/UTB/financial_tech/How downtime and data breaches affect FinTech clients.md",
     "PROJECTS/VFT/UTB/financial_tech/How financial institutions depend on third-party software.md",
     "PROJECTS/VFT/UTB/financial_tech/What a financial technology service provider does.md",
     "PROJECTS/VFT/UTB/financial_tech/What types of sensitive information financial companies handle.md",
-    "PROJECTS/VFT/UTB/Project Sentinel.md",
-    "PROJECTS/VFT/UTB/project_management/Project Charter.md",
     "PROJECTS/VFT/UTB/financial_sector_compliance",
     "PROJECTS/VFT/UTB/project_management",
-    "Pasted image 20261215142250.png",
-    "README.md"
+    "Pasted image 20261215142250.png"
   ]
 }
