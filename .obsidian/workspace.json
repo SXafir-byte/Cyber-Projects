@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PROJECTS/VFT/infrastructure/Vantage Portal - Pilot 1.md",
+                "file": "PROJECTS/VFT/infrastructure/Tools and Applications Used.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Vantage Portal - Pilot 1"
+              "title": "Tools and Applications Used"
             }
           }
         ]
@@ -190,9 +193,17 @@
   },
   "active": "fa1148f023644b5d",
   "lastOpenFiles": [
+    "PROJECTS/VFT/infrastructure/Vantage Portal - Pilot 1 - Setting it Up.md",
+    "PROJECTS/VFT/infrastructure/Tools and Applications Used.md",
+    "PROJECTS/VFT/infrastructure/Vantage Portal - Pilot 1.md",
+    "Pasted image 20261229125825.png",
+    "PROJECTS/VFT/infrastructure/Virtual Machines Settings.md",
+    "Pasted image 20261229115334.png",
+    "Pasted image 20261229114448.png",
+    "Pasted image 20261229113750.png",
+    "Pasted image 20261229113734.png",
     "Pasted image 20261222152948.png",
     "PROJECTS/VFT/UTB/project_management/Project Charter.md",
-    "PROJECTS/VFT/infrastructure/Vantage Portal - Pilot 1.md",
     "PROJECTS/VFT/~$mpany_Profile.docx",
     "PROJECTS/VFT/UTB/Project Sentinel.md",
     "README.md",

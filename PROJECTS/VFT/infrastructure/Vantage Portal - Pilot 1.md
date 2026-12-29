@@ -18,3 +18,7 @@ The bank web services help by increasing the speed of data requests and retrieva
 
 Workflow example from AWS: 
 ![[Pasted image 20261222152948.png]]
+
+
+
+
